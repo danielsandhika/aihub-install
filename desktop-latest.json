@@ -1,7 +1,7 @@
 {
-  "version": "2.2.13",
-  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.13/Interfell-2.2.13-arm64-mac.zip",
-  "sha256": "1a7b12b793ba9c24def4c5bb6fe973f83fd5f432348fbf70dd2f6c5f0b190321",
-  "notes": "- feat: server MCP dibagi antar sesi Claude, nyala waktu dipakai",
-  "sig": "8rFGuBHlBbe8yZwSKRJOMUCq14/BBamqibjG5mGkKoyZTjKrpSCZeSHaPpJi7wVzRLzO1YUa9xRwloBY/0J6DA=="
+  "version": "2.2.14",
+  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.14/Interfell-2.2.14-arm64-mac.zip",
+  "sha256": "e7b1e4ad0a6535b2beb094d742a4ba64a5c40e328e8db0b668cdf9fe34f5e24e",
+  "notes": "- feat: pikiran dan tool call jadi satu garis waktu langkah kerja",
+  "sig": "CEdhL3YwQD2NcIBlFlIAyrzuQBOOh0aW+6Omgr1nP+i4TbeH9nD34S++8Km3CfPq0XTHaKpgRpDO8DTihuxfDQ=="
 }
