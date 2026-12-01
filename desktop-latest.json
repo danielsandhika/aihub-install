@@ -1,7 +1,7 @@
 {
-  "version": "2.2.14",
-  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.14/Interfell-2.2.14-arm64-mac.zip",
-  "sha256": "e7b1e4ad0a6535b2beb094d742a4ba64a5c40e328e8db0b668cdf9fe34f5e24e",
-  "notes": "- feat: pikiran dan tool call jadi satu garis waktu langkah kerja",
-  "sig": "CEdhL3YwQD2NcIBlFlIAyrzuQBOOh0aW+6Omgr1nP+i4TbeH9nD34S++8Km3CfPq0XTHaKpgRpDO8DTihuxfDQ=="
+  "version": "2.2.15",
+  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.15/Interfell-2.2.15-arm64-mac.zip",
+  "sha256": "905ee14c666ca54bf8dc582f1bf5c24287255c66b1ea7c8d4b5838ec3ebbebdb",
+  "notes": "- feat: performa tampilan, animasi ringan, pencarian utuh, antrean diseret",
+  "sig": "F3XkAT7bOWPsEK9k9jp67nopHW/S8UeRwlVrkopiYbZS4aKpGTiqTMhG+z4OelLW9VGy1AXTv9qfm7fQ83XPDA=="
 }
