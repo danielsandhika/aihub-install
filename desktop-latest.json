@@ -1,7 +1,7 @@
 {
-  "version": "2.2.15",
-  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.15/Interfell-2.2.15-arm64-mac.zip",
-  "sha256": "905ee14c666ca54bf8dc582f1bf5c24287255c66b1ea7c8d4b5838ec3ebbebdb",
-  "notes": "- feat: performa tampilan, animasi ringan, pencarian utuh, antrean diseret",
-  "sig": "F3XkAT7bOWPsEK9k9jp67nopHW/S8UeRwlVrkopiYbZS4aKpGTiqTMhG+z4OelLW9VGy1AXTv9qfm7fQ83XPDA=="
+  "version": "2.2.16",
+  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.16/Interfell-2.2.16-arm64-mac.zip",
+  "sha256": "784c14f2fb3bc6ca502b64636ecfb6873c3c8113269725beba9a44adb2a4c30e",
+  "notes": "Meetings: record a meeting on your Mac and get notes, docs or slides. Scheduled: new week agenda. Artifacts: every file the AI made, with search and sorting. Agents and Connectors pages redesigned. PDF preview no longer reloads when you switch tabs.",
+  "sig": "0+mIEgrAHg202pKszEw1mFc6orLw869fUbV5XNEEGLL/WVcOMfDC8DKgKLKdlu7hvkKYj9Tp103Y02tkImj+Dg=="
 }
