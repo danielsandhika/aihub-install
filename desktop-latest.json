@@ -1,7 +1,7 @@
 {
-  "version": "2.2.16",
-  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.16/Interfell-2.2.16-arm64-mac.zip",
-  "sha256": "784c14f2fb3bc6ca502b64636ecfb6873c3c8113269725beba9a44adb2a4c30e",
-  "notes": "Meetings: record a meeting on your Mac and get notes, docs or slides. Scheduled: new week agenda. Artifacts: every file the AI made, with search and sorting. Agents and Connectors pages redesigned. PDF preview no longer reloads when you switch tabs.",
-  "sig": "0+mIEgrAHg202pKszEw1mFc6orLw869fUbV5XNEEGLL/WVcOMfDC8DKgKLKdlu7hvkKYj9Tp103Y02tkImj+Dg=="
+  "version": "2.2.17",
+  "url": "https://github.com/danielsandhika/aihub-install/releases/download/v2.2.17/Interfell-2.2.17-arm64-mac.zip",
+  "sha256": "105b8008cfd9b7abae8fcf7a405b7526b640a66e1844b2d58c2916200c484e8f",
+  "notes": "Connectors now show each platform's real logo (Magnific, monday, Notion, Canva, Google, Figma, Obsidian, Recall.ai).",
+  "sig": "H89PokncxMjTTzSh6lGSnXcWmvh6kNb4niOFhvSC7q0fWF72T3z+zsQuj28BwOEksuVTJe7SJlbgkuN2fDlHDQ=="
 }
